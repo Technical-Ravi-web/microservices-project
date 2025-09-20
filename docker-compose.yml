@@ -1,0 +1,10 @@
+version: "3"
+services:
+  user-service:
+    build: ./User-service
+    ports:
+      - "5000:5000"
+  product-service:
+    image: nginx
+    ports:
+      - "6000:80"
